@@ -60,3 +60,9 @@ while True:
     headline = f" BREAKING NEWS: {subject} {actions} {place_or_things}"
 
     print("\n" + headline)
+
+user_input = input("\ndo you want another headline ? (yes/no)").strip().lower()
+if user_input == "no":
+    break
+
+print("\nGood bye. Have a fun")
